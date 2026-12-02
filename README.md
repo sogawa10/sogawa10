@@ -20,14 +20,6 @@
   </picture>
 </p>
 
-<!-- ■ 研究（コードは非公開なので、プロフィールリポジトリ内の概要ページに飛ばす） -->
-<a id="research"></a>
-## Research
-
-<p align="center">
-  <a href="https://github.com/sogawa10/sogawa10/blob/main/research/kagerou.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-kagerou-night.svg"><img src="./assets/project-kagerou-day.svg" alt="Kagerou" width="100%"></picture></a>
-</p>
-
 <!-- ■ プロジェクト（カードは tools/cards.py の PROJECTS から作る。スター数などは毎日自動更新） -->
 <a id="projects"></a>
 ## Projects
